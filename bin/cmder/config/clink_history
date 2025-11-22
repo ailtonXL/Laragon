@@ -1,0 +1,181 @@
+|CTAG_1663167284_18455859_4204_0
+|s
+mkdir app
+touch test.php
+|s
+|leart
+|lear
+nano test.php 
+cat test.php 
+composer
+|lear
+composer create-project laravel/laravel cursolaravel
+|lear
+php -
+|hp -v
+|lear
+php -v
+|d cursolaravel\
+|hp teste.php
+|lear
+php test.php
+php teste.php
+|lear
+|hp artisan list
+|lear
+|hp artisan serve
+http://127.0.0.1:8000
+php artisan down
+php artisan up
+|hp artisan help
+|lear
+|hp artisan list
+php artisan help view
+|lear
+mkdir SiteDeCasamento
+ls
+CD SiteDeCasamento\
+|code
+|d..
+composer create-project laravel/laravel SiteDeCasamento
+|d SiteDeCasamento\
+.code
+|code
+|d..
+cls
+|d cursolaravel\
+php artisan make:controller ProdutoController
+|hp artisan make:controller ProdutoController --resource
+|lear
+php artisan routes list
+php artisan routes:list
+cleart
+|lear
+|hp artisan route:list
+|lear
+|hp artisan list
+|lear
+php artisan make:controller ProdutoController --resource
+|lear
+php artisan route:list
+|lear
+php artisan 
+|hp artisan migrate
+php artisan migrate:rollback
+php artisan migrate:status
+|lear
+|d ..
+|d SiteDeCasamento\
+|code
+php artisan serve
+|code
+|code
+|code
+|d cursolaravel\
+|hp artisan make:migration create_produtos_table
+,code
+,code cursolaravel
+|lear
+php artisan make:migration fotos
+php artisan  make:migration produtos --create=produtos
+|hp artisan migrate
+php artisan config:clear php artisan cache:clear
+|hp artisan config:clear
+|hp artisan cache:clear
+|hp artisan list
+php artisan route:cache
+php artisan route:clear
+php artisan migration 
+|hp artisan migrate
+|hp artisan config:clear
+|hp artisan cache:clear
+mysql -u root -p
+mysql -u root
+Enter password:
+mysql>
+|hp artisan cache:clear
+|d cursolaravel\
+php artisan config:clear
+php artisan cache:clear
+|hp artisan migrate
+php artisan delete table
+|hp artisan migrate
+|hp artisan migrate
+|hp artisan make:migration alterar_nome_tabela_produtos
+|hp artisan migrate
+php artisan make:migrate create_produtos_table
+|hp artisan make:migration create_produtos_table
+|hp artisan migrate
+|code cursolaravel\
+|hp artisan migrate:reset
+|d cursolaravel\
+php artisan migrate:reset
+|hp artisan migrate:refresh
+|hp artisan migrate:refresh
+|hp artisan migrate:fresh
+|lear
+composer require doctrine/dbal
+php artisan make:model Produto
+php artisan make:migration
+|hp artisan migrate
+php artisan help
+php artisan list
+|hp artisan migrate:fresh
+php artisan route;list
+|hp artisan make:migration create produtos table
+php artisan make:migrate create produtos table
+php artisan make:migration create produtos table
+|hp artisan make:migration create_produtos_table
+|hp artisan migrate
+php artisan migrate:freshe
+|hp artisan migrate:fresh
+clear
+|hp artisan make:migration produtos --create=produtos
+|hp artisan migrate
+|hp artisan make:migration alterar_nome_tabela_produtos
+|hp artisan migrate
+|hp artisan migrate:fresh
+php artisan make:migration alterar_nome_tabela_produtos
+|hp artisan migrate:fresh
+cd ..
+cd SiteDeCasamento\
+,code SiteDeCasamento.code-workspace 
+|hp artisan make:migration create_produtos_table
+|d..
+|d cursolaravel\
+php artisan make:migration create_produtos_table
+|hp artisan migrate:fresh
+|hp artisan migrate
+|hp artisan migrate:fresh
+php artisan migrate 
+|hp artisan migrate:fresh
+php artisan make:migration produtos-- create table 
+php artisan make:migration produtos --create=produto
+|hp artisan migrate
+|hp artisan migrate
+php artisan make:migration alterar_nome_produto
+|hp artisan migrate
+|hp artisan migrate:fresh
+php artisan make:migration --create=produtos
+php artisan make:migration produtos --create=produtos
+|hp artisan migrate
+php artisan make:model Categoria --migration
+php artisan make:model Categoria --migration --controller --resource
+php artisan make:model Categoria -m -cr
+php artisan make:model Categoria -mcr
+php artisan migrate
+|hp artisan migrate:fresh
+php artisan migrate:refresh
+|hp artisan migrate:fresh
+|hp artisan migrate:fresh
+|hp artisan migrate:fresh
+|hp artisan migrate:fresh
+php artisan migrate:fresg
+php artisan migrate:fresh
+cd sd
+|d cursolaravel\
+cd..
+,code cursolaravel\
+cd cursolaravel\
+php artisan make:seeder UserSeeder
+php artisan db:seed

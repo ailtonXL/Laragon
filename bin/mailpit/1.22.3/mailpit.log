@@ -1,0 +1,2 @@
+time="2025/11/08 13:14:25" level=fatal msg="listen tcp 0.0.0.0:8025: bind: Normalmente é permitida apenas uma utilização de cada endereço de soquete (protocolo/endereço de rede/porta)."
+time="2025/11/08 13:14:31" level=fatal msg="listen tcp 0.0.0.0:8025: bind: Normalmente é permitida apenas uma utilização de cada endereço de soquete (protocolo/endereço de rede/porta)."

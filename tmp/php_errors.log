@@ -1,0 +1,3 @@
+[05-Nov-2025 20:22:57 UTC] PHP Fatal error:  Trait "App\Models\HasFactory" not found in C:\laragon\www\cursolaravel\app\Models\Produto.php on line 7
+[05-Nov-2025 20:23:08 UTC] PHP Fatal error:  Trait "App\Models\HasFactory" not found in C:\laragon\www\cursolaravel\app\Models\Produto.php on line 7
+[05-Nov-2025 20:24:53 UTC] PHP Fatal error:  Trait "App\Models\HasFactory" not found in C:\laragon\www\cursolaravel\app\Models\Produto.php on line 7
